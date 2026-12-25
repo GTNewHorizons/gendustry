@@ -26,4 +26,5 @@ class SlotSelector(inv: TileMutatronAdv, slot: Int, x: Int, y: Int)
     return null
   }
   override def isItemValid(stack: ItemStack) = false
+  override def canTakeStack(player: EntityPlayer) = false
 }
